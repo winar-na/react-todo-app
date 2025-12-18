@@ -1,0 +1,91 @@
+{
+  "users": [
+    {
+      "id": "332b",
+      "username": "winniea",
+      "password": "@#123WA"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "2848",
+      "text": "cc",
+      "completed": true,
+      "createdAt": "2025-12-18T10:15:01.292Z",
+      "priority": "high",
+      "category": "Work",
+      "reminder": "2025-12-18T13:14",
+      "username": "winniea"
+    },
+    {
+      "id": "aa6c",
+      "text": "dd",
+      "completed": true,
+      "createdAt": "2025-12-18T10:16:17.781Z",
+      "priority": "high",
+      "category": "Work",
+      "reminder": "2025-12-18T13:16",
+      "username": "winniea"
+    },
+    {
+      "id": "0367",
+      "text": "self-care ",
+      "completed": false,
+      "createdAt": "2025-12-18T15:14:23.750Z",
+      "priority": "high",
+      "category": "Personal",
+      "reminder": "2025-12-18T18:14",
+      "username": "brinana"
+    },
+    {
+      "id": "7210",
+      "text": "make a duty roster",
+      "completed": false,
+      "createdAt": "2025-12-18T15:15:26.660Z",
+      "priority": "high",
+      "category": "Work",
+      "reminder": "2025-12-18T18:15",
+      "username": "brinana"
+    },
+    {
+      "id": "65f9",
+      "text": "take at least 2 glasses of water before bed time",
+      "completed": false,
+      "createdAt": "2025-12-18T15:16:22.079Z",
+      "priority": "high",
+      "category": "Health",
+      "reminder": "2025-12-18T18:16",
+      "username": "brinana"
+    },
+    {
+      "id": "c395",
+      "text": "patient records",
+      "completed": false,
+      "createdAt": "2025-12-18T15:17:50.780Z",
+      "priority": "low",
+      "category": "Work",
+      "reminder": "2025-12-18T18:17",
+      "username": "charlie"
+    },
+    {
+      "id": "66e2",
+      "text": "explore",
+      "completed": false,
+      "createdAt": "2025-12-18T15:25:32.760Z",
+      "priority": "low",
+      "category": "Work",
+      "reminder": "2025-12-18T18:22",
+      "username": "charlie"
+    },
+    {
+      "id": "556f",
+      "text": "finish the task",
+      "completed": false,
+      "createdAt": "2025-12-18T15:29:07.511Z",
+      "priority": "high",
+      "category": "School",
+      "reminder": "2025-12-18T18:29",
+      "username": "charlie"
+    }
+  ]
+}

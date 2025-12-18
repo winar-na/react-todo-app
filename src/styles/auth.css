@@ -1,0 +1,80 @@
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-card {
+  background:burlywood;
+  border-radius: 30px;
+  padding: 40px;
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+}
+
+.brand {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  background-color: white;
+  
+ 
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color:white;
+  border-radius: 50px;
+  color: black;
+  font-size: 16px;
+  cursor: pointer;
+ 
+}
+
+.auth-switch {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.auth-switch button {
+  background: brown;
+  border: none;
+  color:black;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration:none;
+}
+
+.error-text {
+  color:green;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px;
+    max-width: 90%;
+    
+  }
+
+  .brand {
+    font-size: 24px;
+  }
+}

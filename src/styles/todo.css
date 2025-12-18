@@ -1,0 +1,159 @@
+
+.app-card {
+  height: 80vh;
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  background: burlywood;
+  border-radius: 50px;
+  border:none;
+  overflow: hidden;
+}
+
+.todo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  justify-content: space-around;
+  gap: 10PX;
+}
+
+.todo-search {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border:none;
+  margin-bottom: 20px;
+  background: gainsboro;
+  color: black;
+}
+
+.filter-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.filter-row select {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: gainsboro;
+  color:black;
+}
+
+.task-list {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 5px;
+  margin-bottom: 10px;
+}
+
+.task-item {
+  background:brown;
+  padding: 8px;
+  border-radius: 14px;
+  margin-bottom: 5px;
+  border:none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.task-text {
+  flex: 1;
+  font-weight: 500;
+  font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+
+.task-meta {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.category-badge {
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: white;
+  font-size: 12px;
+  margin-left: 8px;
+}
+
+.btn-edit {
+  background:blue;
+  color: white;
+}
+
+.btn-delete {
+  background: #e53935;
+  color: white;
+}
+
+
+.add-task {
+  margin-top: auto;
+  
+}
+
+.add-task-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.add-task-row select,
+.add-task-row input {
+  flex: 1 1 140px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: gainsboro;
+  color: gray
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  width: 300px;
+  height: auto;
+  border: 1px solid whitesmoke;
+ 
+}
+
+@media (max-width: 480px) {
+  .app-card {
+    padding: 15px;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .btn-edit,
+  .btn-delete {
+    width: 100%;
+    margin-top: 6px;
+  }
+
+  .add-task-row {
+    flex-direction: column;
+  }
+}

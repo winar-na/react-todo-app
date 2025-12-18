@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+  min-height: 100vh;
+  padding: 20px;
+  transition: back-ground 0.3s ease, color 0.3s ease;
+}
+
+
+body.dark {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+}
+
+ul {
+  list-style: none;
+}
+
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 14px;
+  transition: transform 0.15s ease, back-ground 0.2s ease;
+  gap:15px;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
